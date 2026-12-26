@@ -30,3 +30,8 @@ Eu aprendo melhor construindo. Por isso, este GitHub reúne projetos de estudo d
 - [Dev.to](https://dev.to/vitor_muniz_ee24687e20043)
 
 São Paulo, Brasil.
+
+## English summary
+
+I am a Software Engineering student transitioning into Design. I study graphic design, UI/UX, web development, Python and accessibility, learning by building, testing and improving real projects.
+
